@@ -1,7 +1,7 @@
 // Auto-generated ClinVar dataset for collagen disorders
 // Tracks monthly NCBI ClinVar snapshots
-export const CLINVAR_RELEASE_DATE = "2026-12";
-export const CLINVAR_LAST_UPDATED = "2026-12-01";
+export const CLINVAR_RELEASE_DATE = "2027-01";
+export const CLINVAR_LAST_UPDATED = "2027-01-01";
 
 export interface ClinVarRecord {
   pos: number; // protein position (1-based)
@@ -209,8 +209,8 @@ export const GENE_CLINVAR_BASELINE: Record<string, ClinVarBaseline> = {
     "cpgPlp": 0,
     "cpgMulti": 0,
     "nonCpgTotal": 348,
-    "nonCpgReported": 61,
-    "nonCpgPlp": 3,
+    "nonCpgReported": 62,
+    "nonCpgPlp": 4,
     "nonCpgMulti": 0
   },
   "COL11A2": {
@@ -321,7 +321,7 @@ export const GENE_CLINVAR_BASELINE: Record<string, ClinVarBaseline> = {
     "nonCpgTotal": 320,
     "nonCpgReported": 116,
     "nonCpgPlp": 114,
-    "nonCpgMulti": 31
+    "nonCpgMulti": 33
   },
   "COL1A2": {
     "collGlyCount": 354,
@@ -330,8 +330,8 @@ export const GENE_CLINVAR_BASELINE: Record<string, ClinVarBaseline> = {
     "cpgPlp": 21,
     "cpgMulti": 20,
     "nonCpgTotal": 328,
-    "nonCpgReported": 150,
-    "nonCpgPlp": 140,
+    "nonCpgReported": 151,
+    "nonCpgPlp": 141,
     "nonCpgMulti": 48
   },
   "COL20A1": {
@@ -440,9 +440,9 @@ export const GENE_CLINVAR_BASELINE: Record<string, ClinVarBaseline> = {
     "cpgPlp": 19,
     "cpgMulti": 17,
     "nonCpgTotal": 341,
-    "nonCpgReported": 120,
+    "nonCpgReported": 122,
     "nonCpgPlp": 111,
-    "nonCpgMulti": 32
+    "nonCpgMulti": 33
   },
   "COL3A1": {
     "collGlyCount": 356,
@@ -462,8 +462,8 @@ export const GENE_CLINVAR_BASELINE: Record<string, ClinVarBaseline> = {
     "cpgPlp": 13,
     "cpgMulti": 11,
     "nonCpgTotal": 412,
-    "nonCpgReported": 85,
-    "nonCpgPlp": 67,
+    "nonCpgReported": 86,
+    "nonCpgPlp": 68,
     "nonCpgMulti": 18
   },
   "COL4A2": {
@@ -539,8 +539,8 @@ export const GENE_CLINVAR_BASELINE: Record<string, ClinVarBaseline> = {
     "cpgPlp": 0,
     "cpgMulti": 0,
     "nonCpgTotal": 349,
-    "nonCpgReported": 57,
-    "nonCpgPlp": 6,
+    "nonCpgReported": 58,
+    "nonCpgPlp": 7,
     "nonCpgMulti": 0
   },
   "COL5A3": {
@@ -838,7 +838,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Otospondylomegaepiphyseal dysplasia, autosomal recessive|not provided|COL11A2-related disorder"
+      "condition": "Otospondylomegaepiphyseal dysplasia, autosomal recessive|COL11A2-related disorder|not provided"
     },
     "667": {
       "pos": 667,
@@ -851,7 +851,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|not specified|Autosomal recessive nonsyndromic hearing loss 53;Fibrochondrogenesis 2;Autosomal dominant nonsyndromic hearing loss 13;Otospondylomegaepiphyseal dysplasia, autosomal recessive;Otospondylomegaepiphyseal dysplasia, autosomal dominant"
+      "condition": "not provided|Autosomal recessive nonsyndromic hearing loss 53;Otospondylomegaepiphyseal dysplasia, autosomal recessive;Autosomal dominant nonsyndromic hearing loss 13;Otospondylomegaepiphyseal dysplasia, autosomal dominant;Fibrochondrogenesis 2|not specified"
     },
     "682": {
       "pos": 682,
@@ -877,7 +877,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Otospondylomegaepiphyseal dysplasia, autosomal dominant;Otospondylomegaepiphyseal dysplasia, autosomal recessive;Autosomal dominant nonsyndromic hearing loss 13;Autosomal recessive nonsyndromic hearing loss 53;Fibrochondrogenesis 2|not provided"
+      "condition": "Fibrochondrogenesis 2;Autosomal dominant nonsyndromic hearing loss 13;Autosomal recessive nonsyndromic hearing loss 53;Otospondylomegaepiphyseal dysplasia, autosomal recessive;Otospondylomegaepiphyseal dysplasia, autosomal dominant|not provided"
     },
     "727": {
       "pos": 727,
@@ -890,7 +890,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Inborn genetic diseases|not specified|Autosomal recessive nonsyndromic hearing loss 53;Autosomal dominant nonsyndromic hearing loss 13;Fibrochondrogenesis 2;Otospondylomegaepiphyseal dysplasia, autosomal dominant;Otospondylomegaepiphyseal dysplasia, autosomal recessive"
+      "condition": "not provided|not specified|Inborn genetic diseases|Otospondylomegaepiphyseal dysplasia, autosomal dominant;Fibrochondrogenesis 2;Otospondylomegaepiphyseal dysplasia, autosomal recessive;Autosomal dominant nonsyndromic hearing loss 13;Autosomal recessive nonsyndromic hearing loss 53"
     },
     "886": {
       "pos": 886,
@@ -955,7 +955,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Autosomal recessive nonsyndromic hearing loss 53|not provided"
+      "condition": "Autosomal recessive nonsyndromic hearing loss 53|not provided|COL11A2-related disorder"
     },
     "1309": {
       "pos": 1309,
@@ -1226,7 +1226,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Benign",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not specified|Junctional epidermolysis bullosa, non-Herlitz type|Epithelial recurrent erosion dystrophy|not provided"
+      "condition": "not specified|Junctional epidermolysis bullosa non-Herlitz type|Epithelial recurrent erosion dystrophy|not provided"
     },
     "440": {
       "pos": 440,
@@ -1239,7 +1239,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Junctional epidermolysis bullosa, non-Herlitz type|Inborn genetic diseases|not provided"
+      "condition": "Junctional epidermolysis bullosa non-Herlitz type|Inborn genetic diseases|not provided"
     },
     "446": {
       "pos": 446,
@@ -1252,7 +1252,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Benign/Likely benign",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Junctional epidermolysis bullosa, non-Herlitz type|not provided|Epidermolysis bullosa, junctional 4, intermediate;Epithelial recurrent erosion dystrophy|COL17A1-related disorder"
+      "condition": "Junctional epidermolysis bullosa non-Herlitz type|not provided|Epidermolysis bullosa, junctional 4, intermediate;Epithelial recurrent erosion dystrophy|COL17A1-related disorder"
     },
     "671": {
       "pos": 671,
@@ -1291,7 +1291,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Junctional epidermolysis bullosa, non-Herlitz type|not provided|Inborn genetic diseases"
+      "condition": "Junctional epidermolysis bullosa non-Herlitz type|Inborn genetic diseases|not provided"
     },
     "842": {
       "pos": 842,
@@ -1397,7 +1397,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Benign/Likely benign",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Knobloch syndrome|not provided"
+      "condition": "Retinal detachment and occipital encephalocele|not provided"
     },
     "387": {
       "pos": 387,
@@ -1410,7 +1410,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Knobloch syndrome|not provided|COL18A1-related disorder|not specified"
+      "condition": "Retinal detachment and occipital encephalocele|not provided|not specified|COL18A1-related disorder"
     },
     "399": {
       "pos": 399,
@@ -1423,7 +1423,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Knobloch syndrome 1;Hereditary glaucoma, primary closed-angle"
+      "condition": "not provided|Hereditary glaucoma, primary closed-angle;Knobloch syndrome 1"
     },
     "405": {
       "pos": 405,
@@ -1501,7 +1501,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Knobloch syndrome|not provided|Inborn genetic diseases|Ocular motility disease"
+      "condition": "Retinal detachment and occipital encephalocele|not provided|Inborn genetic diseases|Disorder of eye movements"
     },
     "520": {
       "pos": 520,
@@ -1527,7 +1527,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Knobloch syndrome|not provided"
+      "condition": "Retinal detachment and occipital encephalocele|not provided"
     },
     "574": {
       "pos": 574,
@@ -1709,7 +1709,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Benign",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not specified|Knobloch syndrome|not provided"
+      "condition": "not specified|Retinal detachment and occipital encephalocele|not provided"
     },
     "931": {
       "pos": 931,
@@ -1748,7 +1748,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Knobloch syndrome|not provided|Inborn genetic diseases|not specified|COL18A1-related disorder"
+      "condition": "Retinal detachment and occipital encephalocele|not provided|Inborn genetic diseases|COL18A1-related disorder|not specified"
     },
     "942": {
       "pos": 942,
@@ -1787,7 +1787,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Hereditary glaucoma, primary closed-angle;Knobloch syndrome 1|COL18A1-related disorder"
+      "condition": "not provided|Knobloch syndrome 1;Hereditary glaucoma, primary closed-angle|COL18A1-related disorder"
     },
     "979": {
       "pos": 979,
@@ -1856,7 +1856,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Osteogenesis imperfecta type I|COL1A1-related disorder|8 conditions"
+      "condition": "Osteogenesis imperfecta type I|not provided|COL1A1-related disorder|8 conditions"
     },
     "142": {
       "pos": 142,
@@ -1947,7 +1947,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta type I|not provided|Osteogenesis imperfecta type III|8 conditions|COL1A1-related disorder"
+      "condition": "Osteogenesis imperfecta type I|Osteogenesis imperfecta type III|not provided|8 conditions|COL1A1-related disorder"
     },
     "434": {
       "pos": 434,
@@ -2038,7 +2038,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta, perinatal lethal|27 conditions|not provided|Abnormality of the skeletal system"
+      "condition": "Abnormality of the skeletal system|not provided|Osteogenesis imperfecta, perinatal lethal|27 conditions"
     },
     "602": {
       "pos": 602,
@@ -2142,7 +2142,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta with normal sclerae, dominant form|Osteogenesis imperfecta type I|not provided|COL1A1-related disorder"
+      "condition": "Osteogenesis imperfecta with normal sclerae, dominant form|Osteogenesis imperfecta type I|not provided|COL1A1-related disorder|Osteogenesis imperfecta"
     },
     "845": {
       "pos": 845,
@@ -2155,7 +2155,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta, perinatal lethal|not provided|Osteogenesis imperfecta type I|COL1A1-related disorder"
+      "condition": "COL1A1-related disorder|Osteogenesis imperfecta, perinatal lethal|not provided|Osteogenesis imperfecta type I"
     },
     "866": {
       "pos": 866,
@@ -2181,7 +2181,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|COL1A1-related disorder|Osteogenesis imperfecta, perinatal lethal|Combined osteogenesis imperfecta and Ehlers-Danlos syndrome 1;Osteogenesis imperfecta, perinatal lethal;Osteogenesis imperfecta type III;Osteogenesis imperfecta type I;Osteogenesis imperfecta with normal sclerae, dominant form"
+      "condition": "not provided|COL1A1-related disorder|Osteogenesis imperfecta, perinatal lethal|Osteogenesis imperfecta with normal sclerae, dominant form;Combined osteogenesis imperfecta and Ehlers-Danlos syndrome 1;Osteogenesis imperfecta, perinatal lethal;Osteogenesis imperfecta type III;Osteogenesis imperfecta type I"
     },
     "950": {
       "pos": 950,
@@ -2194,7 +2194,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Osteogenesis imperfecta, perinatal lethal|Autosomal dominant COL1A1-related disorders"
+      "condition": "not provided|Osteogenesis imperfecta, perinatal lethal|Autosomal dominant COL1A1-related disorders|Genetic Skeletal Disorder"
     },
     "962": {
       "pos": 962,
@@ -2233,7 +2233,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta type III|not provided|Osteogenesis imperfecta type I|Osteogenesis imperfecta, perinatal lethal|autosomal dominant COL1A1-related osteogenesis imperfecta|COL1A1-related disorder"
+      "condition": "Osteogenesis imperfecta, perinatal lethal|autosomal dominant COL1A1-related osteogenesis imperfecta|COL1A1-related disorder|Osteogenesis imperfecta type III|not provided|Osteogenesis imperfecta type I"
     },
     "1076": {
       "pos": 1076,
@@ -2259,7 +2259,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta type I|not provided|COL1A1-related disorder|Osteogenesis imperfecta type I;Osteogenesis imperfecta, perinatal lethal;Osteogenesis imperfecta type III;Osteogenesis imperfecta with normal sclerae, dominant form"
+      "condition": "not provided|COL1A1-related disorder|Osteogenesis imperfecta with normal sclerae, dominant form;Osteogenesis imperfecta type I;Osteogenesis imperfecta, perinatal lethal;Osteogenesis imperfecta type III|Osteogenesis imperfecta type I"
     },
     "1157": {
       "pos": 1157,
@@ -2298,7 +2298,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta, perinatal lethal|not provided|Osteogenesis imperfecta type I|8 conditions"
+      "condition": "not provided|Osteogenesis imperfecta type I|8 conditions|Osteogenesis imperfecta, perinatal lethal"
     }
   },
   "COL1A2": {
@@ -2339,7 +2339,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Osteogenesis imperfecta type I|Postmenopausal osteoporosis|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|Combined osteogenesis imperfecta and Ehlers-Danlos syndrome 2|7 conditions|Osteogenesis imperfecta|COL1A2-related disorder"
+      "condition": "not provided|Osteogenesis imperfecta type I|Menopausal osteoporosis|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|7 conditions|Combined osteogenesis imperfecta and Ehlers-Danlos syndrome 2|COL1A2-related disorder|Osteogenesis imperfecta"
     },
     "280": {
       "pos": 280,
@@ -2352,7 +2352,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta|not provided|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|Increased susceptibility to fractures|Combined osteogenesis imperfecta and Ehlers-Danlos syndrome 2|Osteogenesis imperfecta, perinatal lethal|Ehlers-Danlos syndrome, arthrochalasia type, 2|COL1A2-related disorder|7 conditions|Cardiovascular phenotype|Osteogenesis imperfecta type I"
+      "condition": "Osteogenesis imperfecta|not provided|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|Increased susceptibility to fractures|Combined osteogenesis imperfecta and Ehlers-Danlos syndrome 2|Osteogenesis imperfecta, perinatal lethal|Ehlers-Danlos syndrome, arthrochalasia type, 2|COL1A2-related disorder|7 conditions|Cardiovascular phenotype|Osteogenesis imperfecta type I"
     },
     "292": {
       "pos": 292,
@@ -2365,7 +2365,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta with normal sclerae, dominant form|not provided|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|Osteogenesis imperfecta, perinatal lethal"
+      "condition": "Osteogenesis imperfecta with normal sclerae, dominant form|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|Osteogenesis imperfecta, perinatal lethal|not provided"
     },
     "304": {
       "pos": 304,
@@ -2391,7 +2391,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta, perinatal lethal|Osteogenesis imperfecta|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|Osteogenesis imperfecta type I|Osteogenesis imperfecta with normal sclerae, dominant form"
+      "condition": "Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|Osteogenesis imperfecta, perinatal lethal|Osteogenesis imperfecta|Osteogenesis imperfecta type I|Osteogenesis imperfecta with normal sclerae, dominant form"
     },
     "322": {
       "pos": 322,
@@ -2404,7 +2404,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Osteogenesis imperfecta with normal sclerae, dominant form|Osteogenesis imperfecta|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|See cases|7 conditions|COL1A2-related osteogenesis imperfecta|Osteogenesis imperfecta type I|COL1A2-related disorder|Cardiovascular phenotype"
+      "condition": "not provided|Osteogenesis imperfecta with normal sclerae, dominant form|Osteogenesis imperfecta|See cases|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|7 conditions|COL1A2-related osteogenesis imperfecta|Osteogenesis imperfecta type I|COL1A2-related disorder|Cardiovascular phenotype|Genetic multiple congenital anomalies/dysmorphic syndrome with or without intellectual disability"
     },
     "328": {
       "pos": 328,
@@ -2417,7 +2417,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "6 conditions|Osteogenesis imperfecta with normal sclerae, dominant form|Ehlers-Danlos syndrome, cardiac valvular type|not provided|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|Osteogenesis imperfecta|Osteogenesis imperfecta with normal sclerae, dominant form;Osteogenesis imperfecta, perinatal lethal;Osteogenesis imperfecta type III|COL1A2-related disorder"
+      "condition": "6 conditions|Osteogenesis imperfecta with normal sclerae, dominant form|not provided|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|Ehlers-Danlos syndrome cardiac valvular type|Osteogenesis imperfecta|COL1A2-related disorder|Osteogenesis imperfecta, perinatal lethal;Osteogenesis imperfecta type III;Osteogenesis imperfecta with normal sclerae, dominant form"
     },
     "337": {
       "pos": 337,
@@ -2430,7 +2430,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta type I|Osteogenesis imperfecta type III|Ehlers-Danlos syndrome, classic type|Osteogenesis imperfecta with normal sclerae, dominant form;Osteogenesis imperfecta type III|not provided|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|Osteogenesis imperfecta|Ehlers-Danlos syndrome, arthrochalasia type, 2|Ehlers-Danlos syndrome|COL1A2-related disorder|Osteogenesis imperfecta with normal sclerae, dominant form"
+      "condition": "Osteogenesis imperfecta type I|Ehlers-Danlos syndrome, classic type|Osteogenesis imperfecta type III|Osteogenesis imperfecta with normal sclerae, dominant form;Osteogenesis imperfecta type III|not provided|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|Osteogenesis imperfecta|Ehlers-Danlos syndrome|Ehlers-Danlos syndrome, arthrochalasia type, 2|COL1A2-related disorder|Osteogenesis imperfecta with normal sclerae, dominant form"
     },
     "358": {
       "pos": 358,
@@ -2443,7 +2443,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Osteogenesis imperfecta, perinatal lethal|Osteogenesis imperfecta type III|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|7 conditions|COL1A2-related disorder"
+      "condition": "not provided|Osteogenesis imperfecta type III|Osteogenesis imperfecta, perinatal lethal|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|7 conditions|COL1A2-related disorder"
     },
     "391": {
       "pos": 391,
@@ -2469,7 +2469,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|Osteogenesis imperfecta, perinatal lethal|Osteogenesis imperfecta type III|COL1A2-related disorder"
+      "condition": "Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|not provided|Osteogenesis imperfecta, perinatal lethal|COL1A2-related disorder|Osteogenesis imperfecta type III|7 conditions"
     },
     "469": {
       "pos": 469,
@@ -2508,7 +2508,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|Osteogenesis imperfecta with normal sclerae, dominant form"
+      "condition": "Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|not provided|Osteogenesis imperfecta with normal sclerae, dominant form"
     },
     "592": {
       "pos": 592,
@@ -2534,7 +2534,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta type I|not provided|Osteogenesis imperfecta|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|Osteogenesis imperfecta, perinatal lethal|Osteogenesis imperfecta with normal sclerae, dominant form|COL1A2-related disorder"
+      "condition": "Osteogenesis imperfecta type I|not provided|Osteogenesis imperfecta|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|Osteogenesis imperfecta, perinatal lethal|Osteogenesis imperfecta with normal sclerae, dominant form|COL1A2-related disorder|7 conditions"
     },
     "718": {
       "pos": 718,
@@ -2586,7 +2586,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Ehlers-Danlos syndrome|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|Ehlers-Danlos syndrome, arthrochalasia type, 2|COL1A2-related osteogenesis imperfecta|COL1A2-related disorder|7 conditions"
+      "condition": "not provided|Ehlers-Danlos syndrome|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|Ehlers-Danlos syndrome, arthrochalasia type, 2|COL1A2-related osteogenesis imperfecta|COL1A2-related disorder|7 conditions"
     },
     "919": {
       "pos": 919,
@@ -2599,7 +2599,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|not provided|Cardiovascular phenotype|Ehlers-Danlos syndrome, cardiac valvular type;Ehlers-Danlos syndrome, arthrochalasia type;Osteogenesis imperfecta|COL1A2-related disorder|Ehlers-Danlos syndrome, arthrochalasia type, 2|Combined osteogenesis imperfecta and Ehlers-Danlos syndrome 2|7 conditions"
+      "condition": "Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|not provided|Cardiovascular phenotype|Ehlers-Danlos syndrome cardiac valvular type;Ehlers-Danlos syndrome, arthrochalasia type;Osteogenesis imperfecta|COL1A2-related disorder|Ehlers-Danlos syndrome, arthrochalasia type, 2|Combined osteogenesis imperfecta and Ehlers-Danlos syndrome 2|Osteogenesis imperfecta, perinatal lethal;Osteogenesis imperfecta type III;Osteogenesis imperfecta with normal sclerae, dominant form"
     },
     "943": {
       "pos": 943,
@@ -2612,7 +2612,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Osteogenesis imperfecta|not provided|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|Cardiovascular phenotype|Ehlers Danlos syndrome with a likely monogenic cause"
+      "condition": "Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|not provided|Cardiovascular phenotype|Combined osteogenesis imperfecta and Ehlers-Danlos syndrome 2|Osteogenesis imperfecta"
     },
     "949": {
       "pos": 949,
@@ -2625,7 +2625,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|COL1A2-related disorder"
+      "condition": "not provided|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|COL1A2-related disorder"
     },
     "1012": {
       "pos": 1012,
@@ -2638,7 +2638,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Osteogenesis imperfecta with normal sclerae, dominant form;Osteogenesis imperfecta, perinatal lethal;Osteogenesis imperfecta type III|Osteogenesis imperfecta with normal sclerae, dominant form|Osteogenesis imperfecta|Osteogenesis imperfecta, perinatal lethal|6 conditions|not provided|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|Ehlers-Danlos syndrome, arthrochalasia type, 2|COL1A2-related disorder"
+      "condition": "Osteogenesis imperfecta type III;Osteogenesis imperfecta with normal sclerae, dominant form;Osteogenesis imperfecta, perinatal lethal|Osteogenesis imperfecta with normal sclerae, dominant form|Osteogenesis imperfecta, perinatal lethal|Osteogenesis imperfecta|6 conditions|not provided|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|Ehlers-Danlos syndrome, arthrochalasia type, 2|COL1A2-related disorder"
     },
     "1105": {
       "pos": 1105,
@@ -2651,7 +2651,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Osteogenesis imperfecta|Ehlers-Danlos syndrome, arthrochalasia type, 2|not specified|not provided|Connective tissue disorder|Osteogenesis imperfecta type I;Ehlers-Danlos syndrome, classic type, 1|Ehlers-Danlos syndrome|Cardiovascular phenotype"
+      "condition": "Osteogenesis imperfecta|Ehlers-Danlos syndrome, arthrochalasia type, 2|not specified|Disorder of connective tissue|not provided|Ehlers-Danlos syndrome, classic type, 1;Osteogenesis imperfecta type I|Ehlers-Danlos syndrome|Cardiovascular phenotype"
     }
   },
   "COL20A1": {},
@@ -2872,7 +2872,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "-",
       "reviewStatus": "-",
       "multipleSubmitters": false,
-      "condition": "Cervical cancer|Ovarian cancer"
+      "condition": "Malignant neoplasm of ovary|Malignant neoplasm of cervix uteri"
     }
   },
   "COL27A1": {
@@ -2900,7 +2900,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, single submitter",
       "multipleSubmitters": false,
-      "condition": "not provided|Adrenocortical carcinoma, hereditary|Melanoma"
+      "condition": "Malignant melanoma|Adrenocortical carcinoma, hereditary|not provided"
     },
     "721": {
       "pos": 721,
@@ -3030,7 +3030,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "-",
       "reviewStatus": "-",
       "multipleSubmitters": false,
-      "condition": "Gastric cancer"
+      "condition": "Malignant neoplasm of stomach"
     }
   },
   "COL28A1": {
@@ -3086,7 +3086,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Likely pathogenic",
       "reviewStatus": "criteria provided, single submitter",
       "multipleSubmitters": false,
-      "condition": "Autosomal dominant rhegmatogenous retinal detachment|not provided"
+      "condition": "Autosomal dominant rhegmatogenous retinal detachment|not provided|Genetic Skeletal Disorder"
     },
     "360": {
       "pos": 360,
@@ -3164,7 +3164,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|See cases|Spondyloepiphyseal dysplasia, Stanescu type"
+      "condition": "not provided|See cases|Spondyloepiphyseal dysplasia Stanescu type"
     },
     "546": {
       "pos": 546,
@@ -3177,7 +3177,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Inborn genetic diseases|Achondrogenesis type II|COL2A1-related disorder"
+      "condition": "not provided|Inborn genetic diseases|Achondrogenesis, type II|Genetic Skeletal Disorder|COL2A1-related disorder"
     },
     "687": {
       "pos": 687,
@@ -3190,7 +3190,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Spondyloepiphyseal dysplasia with metatarsal shortening|Stickler syndrome type 1|COL2A1-related disorder|16 conditions|Autosomal dominant COL2A1-related disorders|Spondyloepiphyseal dysplasia congenita"
+      "condition": "not provided|Czech dysplasia metatarsal type|Stickler syndrome type 1|Spondyloepiphyseal dysplasia congenita|COL2A1-related disorder|16 conditions|Autosomal dominant COL2A1-related disorders"
     },
     "711": {
       "pos": 711,
@@ -3203,7 +3203,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Inborn genetic diseases|15 conditions|Spondyloperipheral dysplasia"
+      "condition": "not provided|15 conditions|Spondyloperipheral dysplasia|Inborn genetic diseases"
     },
     "723": {
       "pos": 723,
@@ -3216,7 +3216,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Type 2 collagenopathy|Spondyloepiphyseal dysplasia, Stanescu type"
+      "condition": "not provided|Type 2 collagenopathy|Spondyloepiphyseal dysplasia Stanescu type"
     },
     "831": {
       "pos": 831,
@@ -3320,7 +3320,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Spondyloepimetaphyseal dysplasia, Strudwick type|Type 2 collagenopathy|Achondrogenesis type II|15 conditions|Spondyloperipheral dysplasia|COL2A1-related disorder"
+      "condition": "not provided|Spondyloepimetaphyseal dysplasia, Strudwick type|Achondrogenesis, type II|Type 2 collagenopathy|15 conditions|Spondyloperipheral dysplasia|COL2A1-related disorder"
     },
     "1143": {
       "pos": 1143,
@@ -3346,7 +3346,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Legg-Calve-Perthes disease|Avascular necrosis of femoral head, primary, 1|not provided|15 conditions"
+      "condition": "Osteonecrosis of capital femoral epiphysis|Avascular necrosis of femoral head, primary, 1|not provided|15 conditions"
     },
     "1197": {
       "pos": 1197,
@@ -3359,7 +3359,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Spondyloepiphyseal dysplasia congenita|not provided|Spondyloepimetaphyseal dysplasia, Strudwick type|Stickler syndrome type 1|Namaqualand hip dysplasia|Connective tissue disorder|Type 2 collagenopathy|Inborn genetic diseases|COL2A1-related disorder|8 conditions"
+      "condition": "Spondyloepiphyseal dysplasia congenita|not provided|Spondyloepimetaphyseal dysplasia, Strudwick type|Stickler syndrome type 1|Namaqualand hip dysplasia|Disorder of connective tissue|Type 2 collagenopathy|Inborn genetic diseases|COL2A1-related disorder|8 conditions"
     }
   },
   "COL3A1": {
@@ -3374,7 +3374,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|not provided|Familial thoracic aortic aneurysm and aortic dissection"
+      "condition": "Vascular Ehlers-Danlos syndrome|not provided|Familial thoracic aortic aneurysm and aortic dissection"
     },
     "237": {
       "pos": 237,
@@ -3387,7 +3387,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|not provided|Familial thoracic aortic aneurysm and aortic dissection"
+      "condition": "Vascular Ehlers-Danlos syndrome|not provided|Familial thoracic aortic aneurysm and aortic dissection"
     },
     "324": {
       "pos": 324,
@@ -3400,7 +3400,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|Familial thoracic aortic aneurysm and aortic dissection|not provided"
+      "condition": "Vascular Ehlers-Danlos syndrome|not provided|Familial thoracic aortic aneurysm and aortic dissection"
     },
     "342": {
       "pos": 342,
@@ -3413,7 +3413,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|Familial thoracic aortic aneurysm and aortic dissection|not provided"
+      "condition": "not provided|Vascular Ehlers-Danlos syndrome|Familial thoracic aortic aneurysm and aortic dissection"
     },
     "420": {
       "pos": 420,
@@ -3426,7 +3426,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|Familial thoracic aortic aneurysm and aortic dissection|not provided|Connective and Soft Tissue Disorder|COL3A1-related disorder"
+      "condition": "Vascular Ehlers-Danlos syndrome|Familial thoracic aortic aneurysm and aortic dissection|not provided|Connective and Soft Tissue Disorder|COL3A1-related disorder"
     },
     "444": {
       "pos": 444,
@@ -3439,7 +3439,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|not provided|Familial thoracic aortic aneurysm and aortic dissection"
+      "condition": "Vascular Ehlers-Danlos syndrome|not provided|Familial thoracic aortic aneurysm and aortic dissection"
     },
     "540": {
       "pos": 540,
@@ -3452,7 +3452,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|not provided|Familial thoracic aortic aneurysm and aortic dissection"
+      "condition": "Vascular Ehlers-Danlos syndrome|not provided|Familial thoracic aortic aneurysm and aortic dissection"
     },
     "555": {
       "pos": 555,
@@ -3465,7 +3465,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Likely pathogenic",
       "reviewStatus": "criteria provided, single submitter",
       "multipleSubmitters": false,
-      "condition": "Ehlers-Danlos syndrome, type 4"
+      "condition": "Vascular Ehlers-Danlos syndrome"
     },
     "582": {
       "pos": 582,
@@ -3478,7 +3478,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|not provided|Familial thoracic aortic aneurysm and aortic dissection|COL3A1-related disorder"
+      "condition": "Vascular Ehlers-Danlos syndrome|not provided|Familial thoracic aortic aneurysm and aortic dissection|COL3A1-related disorder"
     },
     "666": {
       "pos": 666,
@@ -3491,7 +3491,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|Ehlers-Danlos syndrome, type 4;Polymicrogyria with or without vascular-type Ehlers-Danlos syndrome|Familial thoracic aortic aneurysm and aortic dissection|not provided|Ehlers-Danlos syndrome"
+      "condition": "Vascular Ehlers-Danlos syndrome|Familial thoracic aortic aneurysm and aortic dissection|Polymicrogyria with or without vascular-type Ehlers-Danlos syndrome;Vascular Ehlers-Danlos syndrome|not provided|Ehlers-Danlos syndrome"
     },
     "786": {
       "pos": 786,
@@ -3504,7 +3504,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|not provided|Familial thoracic aortic aneurysm and aortic dissection|COL3A1-related disorder"
+      "condition": "Vascular Ehlers-Danlos syndrome|not provided|Familial thoracic aortic aneurysm and aortic dissection|COL3A1-related disorder"
     },
     "897": {
       "pos": 897,
@@ -3517,7 +3517,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|Familial thoracic aortic aneurysm and aortic dissection|COL3A1-related disorder|not provided"
+      "condition": "not provided|Vascular Ehlers-Danlos syndrome|Familial thoracic aortic aneurysm and aortic dissection|COL3A1-related disorder|Autism or early-onset severe neurodevelopmental disorders with or without intellectual disability"
     },
     "987": {
       "pos": 987,
@@ -3530,7 +3530,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|Familial thoracic aortic aneurysm and aortic dissection"
+      "condition": "Vascular Ehlers-Danlos syndrome|Familial thoracic aortic aneurysm and aortic dissection"
     },
     "1056": {
       "pos": 1056,
@@ -3543,7 +3543,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Familial thoracic aortic aneurysm and aortic dissection|Micrognathia|Ehlers-Danlos syndrome, type 4"
+      "condition": "not provided|Familial thoracic aortic aneurysm and aortic dissection|Congenital micrognathism|Vascular Ehlers-Danlos syndrome"
     },
     "1077": {
       "pos": 1077,
@@ -3556,7 +3556,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Cardiovascular phenotype|not provided|See cases|Ehlers-Danlos syndrome, type 4"
+      "condition": "Cardiovascular phenotype|not provided|See cases|Vascular Ehlers-Danlos syndrome"
     },
     "1131": {
       "pos": 1131,
@@ -3569,7 +3569,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Ehlers-Danlos syndrome, type 4|not provided|Familial thoracic aortic aneurysm and aortic dissection"
+      "condition": "Vascular Ehlers-Danlos syndrome|not provided|Familial thoracic aortic aneurysm and aortic dissection"
     }
   },
   "COL4A1": {
@@ -3584,7 +3584,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome;Brain small vessel disease 1 with or without ocular anomalies;Hemorrhage, intracerebral, susceptibility to;Retinal arterial tortuosity;Microangiopathy and leukoencephalopathy, pontine, autosomal dominant|Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome|Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome;Brain small vessel disease 1 with or without ocular anomalies;Retinal arterial tortuosity;Microangiopathy and leukoencephalopathy, pontine, autosomal dominant"
+      "condition": "not provided|Microangiopathy and leukoencephalopathy, pontine, autosomal dominant;Hemorrhage, intracerebral, susceptibility to;Retinal arterial tortuosity;COL4A1-related familial vascular leukoencephalopathy;Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome|Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome|Microangiopathy and leukoencephalopathy, pontine, autosomal dominant;Retinal arterial tortuosity;COL4A1-related familial vascular leukoencephalopathy;Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome"
     },
     "179": {
       "pos": 179,
@@ -3623,7 +3623,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Anterior segment dysgenesis|Brain small vessel disease 1 with or without ocular anomalies|COL4A1-related disorder"
+      "condition": "not provided|Anterior segment dysgenesis|COL4A1-related familial vascular leukoencephalopathy|COL4A1-related disorder"
     },
     "275": {
       "pos": 275,
@@ -3636,7 +3636,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Brain small vessel disease 1 with or without ocular anomalies|Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome"
+      "condition": "not provided|Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome|COL4A1-related familial vascular leukoencephalopathy"
     },
     "290": {
       "pos": 290,
@@ -3675,7 +3675,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Inborn genetic diseases|COL4A1-related disorder|Retinal arterial tortuosity;Brain small vessel disease 1 with or without ocular anomalies;Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome;Microangiopathy and leukoencephalopathy, pontine, autosomal dominant;Hemorrhage, intracerebral, susceptibility to|Melanoma|Retinal arterial tortuosity;Brain small vessel disease 1 with or without ocular anomalies;Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome;Microangiopathy and leukoencephalopathy, pontine, autosomal dominant"
+      "condition": "not provided|Inborn genetic diseases|COL4A1-related disorder|Microangiopathy and leukoencephalopathy, pontine, autosomal dominant;Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome;Retinal arterial tortuosity;Hemorrhage, intracerebral, susceptibility to;COL4A1-related familial vascular leukoencephalopathy|Malignant melanoma|Microangiopathy and leukoencephalopathy, pontine, autosomal dominant;Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome;Retinal arterial tortuosity;COL4A1-related familial vascular leukoencephalopathy"
     },
     "371": {
       "pos": 371,
@@ -3688,7 +3688,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome|not provided|Autosomal dominant COL4A1-related disorders"
+      "condition": "Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome|not provided|Autosomal dominant COL4A1-related disorders"
     },
     "437": {
       "pos": 437,
@@ -3701,7 +3701,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Brain small vessel disease 1 with or without ocular anomalies"
+      "condition": "not provided|COL4A1-related familial vascular leukoencephalopathy"
     },
     "474": {
       "pos": 474,
@@ -3727,7 +3727,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome|not provided|Brain small vessel disease 1 with or without ocular anomalies|Brain small vessel disease 1 with or without ocular anomalies;Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome;Hemorrhage, intracerebral, susceptibility to;Microangiopathy and leukoencephalopathy, pontine, autosomal dominant;Retinal arterial tortuosity"
+      "condition": "Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome|not provided|Microangiopathy and leukoencephalopathy, pontine, autosomal dominant;Retinal arterial tortuosity;Hemorrhage, intracerebral, susceptibility to;COL4A1-related familial vascular leukoencephalopathy;Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome|COL4A1-related familial vascular leukoencephalopathy"
     },
     "553": {
       "pos": 553,
@@ -3753,7 +3753,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Brain small vessel disease 1 with or without ocular anomalies"
+      "condition": "not provided|COL4A1-related familial vascular leukoencephalopathy"
     },
     "670": {
       "pos": 670,
@@ -3766,7 +3766,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Brain small vessel disease 1 with or without ocular anomalies|COL4A1-related disorder"
+      "condition": "not provided|COL4A1-related familial vascular leukoencephalopathy|COL4A1-related disorder"
     },
     "696": {
       "pos": 696,
@@ -3779,7 +3779,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Intracranial hemorrhage;Cerebral calcification|Abnormal corpus callosum morphology;Intraventricular hemorrhage|Brain small vessel disease 1 with or without ocular anomalies|COL4A1-related disorder|Brain small vessel disease 1 with or without ocular anomalies;Hemorrhage, intracerebral, susceptibility to;Retinal arterial tortuosity"
+      "condition": "not provided|Intracranial hemorrhage;Cerebral calcification|Abnormal corpus callosum morphology;Ventricular hemorrhage|COL4A1-related familial vascular leukoencephalopathy|Retinal arterial tortuosity;Hemorrhage, intracerebral, susceptibility to;COL4A1-related familial vascular leukoencephalopathy|COL4A1-related disorder"
     },
     "749": {
       "pos": 749,
@@ -3792,7 +3792,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Brain small vessel disease 1 with or without ocular anomalies|not provided"
+      "condition": "not provided|COL4A1-related familial vascular leukoencephalopathy"
     },
     "755": {
       "pos": 755,
@@ -3805,7 +3805,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome|Brain small vessel disease 1 with or without ocular anomalies|Inborn genetic diseases"
+      "condition": "not provided|Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome|COL4A1-related familial vascular leukoencephalopathy|Inborn genetic diseases"
     },
     "773": {
       "pos": 773,
@@ -3818,7 +3818,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Inborn genetic diseases|Brain small vessel disease 1 with or without ocular anomalies|Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome;Hemorrhage, intracerebral, susceptibility to;Retinal arterial tortuosity;Microangiopathy and leukoencephalopathy, pontine, autosomal dominant;Brain small vessel disease 1 with or without ocular anomalies|COL4A1-related disorder|Autosomal dominant COL4A1-related disorders"
+      "condition": "not provided|Inborn genetic diseases|COL4A1-related familial vascular leukoencephalopathy|COL4A1-related familial vascular leukoencephalopathy;Retinal arterial tortuosity;Microangiopathy and leukoencephalopathy, pontine, autosomal dominant;Hemorrhage, intracerebral, susceptibility to;Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome|COL4A1-related disorder|Autosomal dominant COL4A1-related disorders"
     },
     "832": {
       "pos": 832,
@@ -3831,7 +3831,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Inborn genetic diseases|not provided|Brain small vessel disease 1 with or without ocular anomalies|Microangiopathy and leukoencephalopathy, pontine, autosomal dominant|COL4A1-related disorder"
+      "condition": "Inborn genetic diseases|not provided|COL4A1-related familial vascular leukoencephalopathy|Microangiopathy and leukoencephalopathy, pontine, autosomal dominant|COL4A1-related disorder"
     },
     "888": {
       "pos": 888,
@@ -3844,7 +3844,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Brain small vessel disease 1 with or without ocular anomalies|not provided|COL4A1-related disorder"
+      "condition": "COL4A1-related familial vascular leukoencephalopathy|not provided|COL4A1-related disorder"
     },
     "930": {
       "pos": 930,
@@ -3857,7 +3857,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Brain small vessel disease 1 with or without ocular anomalies|not provided|COL4A1-related disorder"
+      "condition": "COL4A1-related familial vascular leukoencephalopathy|not provided|COL4A1-related disorder"
     },
     "981": {
       "pos": 981,
@@ -3883,7 +3883,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|COL4A1-related disorder|Brain small vessel disease 1 with or without ocular anomalies"
+      "condition": "not provided|COL4A1-related familial vascular leukoencephalopathy|COL4A1-related disorder"
     },
     "1198": {
       "pos": 1198,
@@ -3896,7 +3896,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|COL4A1 or COL4A2-related cerebral small vessel disease"
+      "condition": "not provided|COL4A1 or COL4A2-related cerebral small vessel disease|Cerebellar malformation"
     },
     "1239": {
       "pos": 1239,
@@ -3922,7 +3922,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Brain small vessel disease 1 with or without ocular anomalies|not provided|Brain small vessel disease 1 with or without ocular anomalies;Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome;Hemorrhage, intracerebral, susceptibility to;Microangiopathy and leukoencephalopathy, pontine, autosomal dominant;Retinal arterial tortuosity|COL4A1-related disorder"
+      "condition": "COL4A1-related familial vascular leukoencephalopathy|not provided|Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome;Retinal arterial tortuosity;Hemorrhage, intracerebral, susceptibility to;COL4A1-related familial vascular leukoencephalopathy;Microangiopathy and leukoencephalopathy, pontine, autosomal dominant|COL4A1-related disorder"
     },
     "1360": {
       "pos": 1360,
@@ -3948,7 +3948,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Brain small vessel disease 1 with or without ocular anomalies;Microangiopathy and leukoencephalopathy, pontine, autosomal dominant;Retinal arterial tortuosity;Autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome;Hemorrhage, intracerebral, susceptibility to"
+      "condition": "not provided|COL4A1-related familial vascular leukoencephalopathy;Hemorrhage, intracerebral, susceptibility to;Retinal arterial tortuosity;Microangiopathy and leukoencephalopathy, pontine, autosomal dominant;Hereditary angiopathy with nephropathy, aneurysms, and muscle cramps syndrome"
     },
     "1414": {
       "pos": 1414,
@@ -4301,7 +4301,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, single submitter",
       "multipleSubmitters": false,
-      "condition": "not provided"
+      "condition": "not provided|Genetic multiple congenital anomalies/dysmorphic syndrome with or without intellectual disability"
     },
     "941": {
       "pos": 941,
@@ -4418,7 +4418,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Inborn genetic diseases|Brain small vessel disease 2A, autosomal dominant|not provided|Hemorrhage, intracerebral, susceptibility to"
+      "condition": "Inborn genetic diseases|Brain small vessel disease 2A, autosomal dominant|not provided|Hemorrhage, intracerebral, susceptibility to|Cerebellar malformation"
     },
     "1389": {
       "pos": 1389,
@@ -4485,7 +4485,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Autosomal dominant Alport syndrome|Autosomal recessive Alport syndrome|not provided|COL4A3-related disorder|Alport syndrome 3b, autosomal recessive|Autosomal dominant Alport syndrome;Hematuria, benign familial, 2;Alport syndrome 3b, autosomal recessive|Alport syndrome"
+      "condition": "Autosomal dominant Alport syndrome|Autosomal recessive Alport syndrome|not provided|COL4A3-related disorder|Alport syndrome 3b, autosomal recessive|Alport syndrome|Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2;Autosomal dominant Alport syndrome"
     },
     "118": {
       "pos": 118,
@@ -4511,7 +4511,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Autosomal dominant Alport syndrome|Autosomal recessive Alport syndrome|not specified|Autosomal dominant Alport syndrome;Autosomal recessive Alport syndrome;Benign familial hematuria|Alport syndrome|not provided|Inborn genetic diseases"
+      "condition": "Autosomal dominant Alport syndrome|Autosomal dominant Alport syndrome;Autosomal recessive Alport syndrome;Thin basement membrane disease|not specified|Autosomal recessive Alport syndrome|not provided|Alport syndrome|Inborn genetic diseases"
     },
     "174": {
       "pos": 174,
@@ -4524,7 +4524,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Autosomal recessive Alport syndrome|Autosomal dominant Alport syndrome|COL4A3-related disorder|Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2;Autosomal dominant Alport syndrome|Alport syndrome 3b, autosomal recessive|Hematuria"
+      "condition": "not provided|Autosomal recessive Alport syndrome|Autosomal dominant Alport syndrome|COL4A3-related disorder|Alport syndrome 3b, autosomal recessive|Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2;Autosomal dominant Alport syndrome|Blood in urine"
     },
     "300": {
       "pos": 300,
@@ -4537,7 +4537,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Autosomal dominant Alport syndrome|Alport syndrome|not specified|Benign familial hematuria|COL4A3-related disorder|Autosomal dominant Alport syndrome;Hematuria, benign familial, 2;Alport syndrome 3b, autosomal recessive|Inborn genetic diseases|Alport syndrome 3b, autosomal recessive|Hematuria|Autosomal dominant Alport syndrome;Alport syndrome 3b, autosomal recessive"
+      "condition": "not provided|Autosomal dominant Alport syndrome|Alport syndrome|not specified|Thin basement membrane disease|COL4A3-related disorder|Autosomal dominant Alport syndrome;Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2|Inborn genetic diseases|Alport syndrome 3b, autosomal recessive|Blood in urine|Autosomal dominant Alport syndrome;Alport syndrome 3b, autosomal recessive"
     },
     "378": {
       "pos": 378,
@@ -4550,7 +4550,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|COL4A3-related disorder|Alport syndrome|Autosomal dominant Alport syndrome;Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2"
+      "condition": "not provided|COL4A3-related disorder|Alport syndrome|Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2;Autosomal dominant Alport syndrome"
     },
     "452": {
       "pos": 452,
@@ -4576,7 +4576,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Autosomal dominant Alport syndrome|Autosomal dominant Alport syndrome;Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2|Alport syndrome|COL4A3-related disorder"
+      "condition": "not provided|Autosomal dominant Alport syndrome|Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2;Autosomal dominant Alport syndrome|Alport syndrome|COL4A3-related disorder"
     },
     "619": {
       "pos": 619,
@@ -4589,7 +4589,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Autosomal dominant Alport syndrome|not provided|Autosomal dominant Alport syndrome;Benign familial hematuria|Autosomal recessive Alport syndrome|Alport syndrome|Autosomal dominant Alport syndrome;Hematuria, benign familial, 2;Alport syndrome 3b, autosomal recessive|COL4A3-related disorder"
+      "condition": "Autosomal dominant Alport syndrome|not provided|Autosomal dominant Alport syndrome;Thin basement membrane disease|Autosomal recessive Alport syndrome|Alport syndrome|Autosomal dominant Alport syndrome;Hematuria, benign familial, 2;Alport syndrome 3b, autosomal recessive|COL4A3-related disorder"
     },
     "637": {
       "pos": 637,
@@ -4602,7 +4602,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Autosomal recessive Alport syndrome|Autosomal dominant Alport syndrome|not provided|Alport syndrome|Autosomal dominant Alport syndrome;Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2|COL4A3-related disorder"
+      "condition": "Autosomal recessive Alport syndrome|Autosomal dominant Alport syndrome|not provided|Alport syndrome|Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2;Autosomal dominant Alport syndrome|COL4A3-related disorder"
     },
     "640": {
       "pos": 640,
@@ -4615,7 +4615,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Autosomal recessive Alport syndrome|not provided|Microscopic hematuria|Autosomal dominant Alport syndrome|Alport syndrome 3b, autosomal recessive|Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2;Autosomal dominant Alport syndrome|Alport syndrome|COL4A3-related disorder"
+      "condition": "Autosomal recessive Alport syndrome|not provided|Microscopic hematuria|Autosomal dominant Alport syndrome|Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2;Autosomal dominant Alport syndrome|Alport syndrome 3b, autosomal recessive|Alport syndrome|COL4A3-related disorder"
     },
     "643": {
       "pos": 643,
@@ -4628,7 +4628,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Alport syndrome|not provided|Autosomal recessive Alport syndrome|Hematuria, benign familial, 2;Alport syndrome 3b, autosomal recessive;Autosomal dominant Alport syndrome|COL4A3-related disorder"
+      "condition": "Alport syndrome|Autosomal recessive Alport syndrome|not provided|Autosomal dominant Alport syndrome;Hematuria, benign familial, 2;Alport syndrome 3b, autosomal recessive|COL4A3-related disorder"
     },
     "943": {
       "pos": 943,
@@ -4667,7 +4667,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Autosomal dominant Alport syndrome|not provided|Autosomal recessive Alport syndrome|Alport syndrome|Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2;Autosomal dominant Alport syndrome|Alport syndrome 3b, autosomal recessive|Hematuria, benign familial, 1|COL4A3-related disorder"
+      "condition": "Autosomal dominant Alport syndrome|not provided|Autosomal recessive Alport syndrome|Alport syndrome|Autosomal dominant Alport syndrome;Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2|Alport syndrome 3b, autosomal recessive|Hematuria, benign familial, 1|COL4A3-related disorder"
     },
     "1231": {
       "pos": 1231,
@@ -4680,7 +4680,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Autosomal recessive Alport syndrome|not provided|Alport syndrome 3b, autosomal recessive;Hematuria, benign familial, 2;Autosomal dominant Alport syndrome|not specified|COL4A3-related disorder"
+      "condition": "Autosomal recessive Alport syndrome|not provided|Autosomal dominant Alport syndrome;Hematuria, benign familial, 2;Alport syndrome 3b, autosomal recessive|not specified|COL4A3-related disorder"
     }
   },
   "COL4A4": {
@@ -4708,7 +4708,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Autosomal recessive Alport syndrome;Hematuria, benign familial, 1"
+      "condition": "not provided|Hematuria, benign familial, 1;Autosomal recessive Alport syndrome"
     },
     "466": {
       "pos": 466,
@@ -4721,7 +4721,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Autosomal recessive Alport syndrome|Alport syndrome|Autosomal recessive Alport syndrome;Hematuria, benign familial, 1|Autosomal dominant Alport syndrome|Hematuria|COL4A4-related disorder|Hematuria, benign familial, 1"
+      "condition": "not provided|Autosomal recessive Alport syndrome|Alport syndrome|Hematuria, benign familial, 1;Autosomal recessive Alport syndrome|Blood in urine|Autosomal dominant Alport syndrome|COL4A4-related disorder|Hematuria, benign familial, 1"
     },
     "748": {
       "pos": 748,
@@ -4734,7 +4734,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Autosomal recessive Alport syndrome|Benign familial hematuria|not provided|COL4A4-related disorder|Autosomal recessive Alport syndrome;Hematuria, benign familial, 1|Inborn genetic diseases|Alport syndrome|Hematuria, benign familial, 1"
+      "condition": "Autosomal recessive Alport syndrome|Thin basement membrane disease|not provided|COL4A4-related disorder|Hematuria, benign familial, 1;Autosomal recessive Alport syndrome|Inborn genetic diseases|Hematuria, benign familial, 1|Alport syndrome"
     },
     "864": {
       "pos": 864,
@@ -4760,7 +4760,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Benign familial hematuria|Alport syndrome|Autosomal recessive Alport syndrome;Hematuria, benign familial, 1|Autosomal dominant Alport syndrome|Autosomal recessive Alport syndrome|COL4A4-related disorder"
+      "condition": "not provided|Thin basement membrane disease|Alport syndrome|Hematuria, benign familial, 1;Autosomal recessive Alport syndrome|Autosomal recessive Alport syndrome|Autosomal dominant Alport syndrome|COL4A4-related disorder"
     },
     "918": {
       "pos": 918,
@@ -4773,7 +4773,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Alport syndrome|Autosomal recessive Alport syndrome|not provided|Inborn genetic diseases|COL4A4-related disorder|Autosomal recessive Alport syndrome;Hematuria, benign familial, 1|Thyroid cancer, nonmedullary, 1"
+      "condition": "Alport syndrome|Autosomal recessive Alport syndrome|not provided|Inborn genetic diseases|COL4A4-related disorder|Hematuria, benign familial, 1;Autosomal recessive Alport syndrome|Thyroid cancer, nonmedullary, 1"
     },
     "960": {
       "pos": 960,
@@ -4786,7 +4786,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Autosomal recessive Alport syndrome|not provided|Autosomal dominant Alport syndrome|Alport syndrome|Hematuria, benign familial, 1"
+      "condition": "Autosomal recessive Alport syndrome|not provided|Blood in urine|Autosomal dominant Alport syndrome|Hematuria, benign familial, 1|Alport syndrome"
     },
     "996": {
       "pos": 996,
@@ -4799,7 +4799,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Benign familial hematuria|not provided|Alport syndrome|Autosomal recessive Alport syndrome;Hematuria, benign familial, 1|COL4A4-related disorder|not specified|Autosomal recessive Alport syndrome"
+      "condition": "Thin basement membrane disease|not provided|Alport syndrome|COL4A4-related disorder|Hematuria, benign familial, 1;Autosomal recessive Alport syndrome|not specified|Autosomal recessive Alport syndrome"
     },
     "1008": {
       "pos": 1008,
@@ -4812,7 +4812,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Autosomal recessive Alport syndrome|not provided|COL4A4-related disorder|Hematuria, benign familial, 1;Autosomal recessive Alport syndrome|Autosomal dominant COL4A4-related disorders|Alport syndrome"
+      "condition": "Autosomal recessive Alport syndrome|not provided|COL4A4-related disorder|Hematuria, benign familial, 1;Autosomal recessive Alport syndrome|Alport syndrome|Autosomal dominant COL4A4-related disorders"
     },
     "1103": {
       "pos": 1103,
@@ -4825,7 +4825,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Autosomal recessive Alport syndrome|not provided|Hematuria|COL4A4-related disorder|Alport syndrome|Hematuria, benign familial, 1"
+      "condition": "Autosomal recessive Alport syndrome|not provided|Blood in urine|Alport syndrome|Hematuria, benign familial, 1|COL4A4-related disorder"
     },
     "1136": {
       "pos": 1136,
@@ -4864,7 +4864,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|not specified|COL4A4-related disorder|Alport syndrome|Autosomal recessive Alport syndrome;Hematuria, benign familial, 1|Hematuria, benign familial, 1|Autosomal dominant Alport syndrome;Hematuria, benign familial, 1|Autosomal recessive Alport syndrome"
+      "condition": "not provided|not specified|COL4A4-related disorder|Alport syndrome|Hematuria, benign familial, 1;Autosomal recessive Alport syndrome|Hematuria, benign familial, 1|Hematuria, benign familial, 1;Autosomal dominant Alport syndrome|Autosomal recessive Alport syndrome"
     },
     "1430": {
       "pos": 1430,
@@ -4877,7 +4877,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Alport syndrome|Autosomal recessive Alport syndrome;Hematuria, benign familial, 1|Hematuria, benign familial, 1|COL4A4-related disorder"
+      "condition": "not provided|Alport syndrome|Hematuria, benign familial, 1;Autosomal recessive Alport syndrome|Hematuria, benign familial, 1|COL4A4-related disorder"
     },
     "1439": {
       "pos": 1439,
@@ -4983,7 +4983,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "X-linked Alport syndrome|not provided|Atypical hemolytic-uremic syndrome|Alport syndrome|Autosomal dominant Alport syndrome|COL4A5-related disorders"
+      "condition": "X-linked Alport syndrome|not provided|Alport syndrome|Atypical hemolytic uremic syndrome|Autosomal dominant Alport syndrome|COL4A5-related disorders"
     },
     "1030": {
       "pos": 1030,
@@ -4996,7 +4996,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Alport syndrome|X-linked Alport syndrome|Nephrotic syndrome|Hematuria|COL4A5-related disorders"
+      "condition": "not provided|Alport syndrome|Nephrotic syndrome|X-linked Alport syndrome|Blood in urine|COL4A5-related disorders"
     },
     "1107": {
       "pos": 1107,
@@ -5035,7 +5035,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "X-linked Alport syndrome|not provided|COL4A5-related disorder|Inborn genetic diseases|Hematuria|COL4A5-related disorders"
+      "condition": "X-linked Alport syndrome|not provided|COL4A5-related disorder|Inborn genetic diseases|Blood in urine|COL4A5-related disorders"
     },
     "1229": {
       "pos": 1229,
@@ -5403,7 +5403,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Ehlers-Danlos syndrome, classic type, 1"
+      "condition": "not provided|Ehlers-Danlos syndrome, classic type, 1|Ehlers Danlos syndrome with a likely monogenic cause"
     },
     "1000": {
       "pos": 1000,
@@ -5494,7 +5494,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Connective tissue disorder|Ehlers-Danlos syndrome, classic type, 2;Ehlers-Danlos syndrome, classic type, 1|not provided|Ehlers-Danlos syndrome, classic type, 1|Familial thoracic aortic aneurysm and aortic dissection|not specified"
+      "condition": "Disorder of connective tissue|Ehlers-Danlos syndrome, classic type, 1;Ehlers-Danlos syndrome classic type 2|not provided|Ehlers-Danlos syndrome, classic type, 1|Familial thoracic aortic aneurysm and aortic dissection|not specified"
     },
     "1210": {
       "pos": 1210,
@@ -5730,7 +5730,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Ehlers-Danlos syndrome, classic type, 1|not provided"
+      "condition": "Ehlers-Danlos syndrome, classic type, 1|not provided|Ehlers Danlos syndrome with a likely monogenic cause"
     },
     "702": {
       "pos": 702,
@@ -5743,7 +5743,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Ehlers-Danlos syndrome, classic type, 1|Familial thoracic aortic aneurysm and aortic dissection|Cardiovascular phenotype|Ehlers-Danlos syndrome, classic type, 2"
+      "condition": "not provided|Ehlers-Danlos syndrome, classic type, 1|Familial thoracic aortic aneurysm and aortic dissection|Cardiovascular phenotype|Ehlers-Danlos syndrome classic type 2"
     },
     "849": {
       "pos": 849,
@@ -5836,7 +5836,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "-",
       "reviewStatus": "-",
       "multipleSubmitters": false,
-      "condition": "Melanoma"
+      "condition": "Malignant melanoma"
     },
     "1265": {
       "pos": 1265,
@@ -5994,7 +5994,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Inborn genetic diseases|Bethlem myopathy 1A|Collagen 6-related myopathy"
+      "condition": "Inborn genetic diseases|Collagen 6-related myopathy|Bethlem myopathy 1A"
     },
     "422": {
       "pos": 422,
@@ -6498,7 +6498,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|7 conditions|Epidermolysis bullosa dystrophica"
+      "condition": "not provided|7 conditions|Dystrophic epidermolysis bullosa"
     },
     "1314": {
       "pos": 1314,
@@ -6511,7 +6511,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Epidermolysis bullosa dystrophica|Recessive dystrophic epidermolysis bullosa"
+      "condition": "not provided|Recessive dystrophic epidermolysis bullosa|Dystrophic epidermolysis bullosa"
     },
     "1353": {
       "pos": 1353,
@@ -6550,7 +6550,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|7 conditions|Recessive dystrophic epidermolysis bullosa|Epidermolysis bullosa dystrophica"
+      "condition": "not provided|7 conditions|Recessive dystrophic epidermolysis bullosa|Dystrophic epidermolysis bullosa"
     },
     "1578": {
       "pos": 1578,
@@ -6589,7 +6589,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Epidermolysis bullosa dystrophica|COL7A1-related disorder"
+      "condition": "not provided|Dystrophic epidermolysis bullosa|COL7A1-related disorder"
     },
     "1809": {
       "pos": 1809,
@@ -6615,7 +6615,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Recessive dystrophic epidermolysis bullosa|not provided|7 conditions|Epidermolysis bullosa dystrophica"
+      "condition": "Recessive dystrophic epidermolysis bullosa|not provided|7 conditions|Dystrophic epidermolysis bullosa"
     },
     "1997": {
       "pos": 1997,
@@ -6641,7 +6641,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Dominant dystrophic epidermolysis bullosa with absence of skin|not provided|Inborn genetic diseases|Epidermolysis bullosa dystrophica|COL7A1-related disorder|Generalized dominant dystrophic epidermolysis bullosa"
+      "condition": "not provided|Inborn genetic diseases|Dominant dystrophic epidermolysis bullosa with absence of skin|Dystrophic epidermolysis bullosa|COL7A1-related disorder|Autosomal dominant generalized dystrophic epidermolysis bullosa"
     },
     "2028": {
       "pos": 2028,
@@ -6654,7 +6654,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|7 conditions|Epidermolysis bullosa dystrophica|Generalized dominant dystrophic epidermolysis bullosa|Dominant dystrophic epidermolysis bullosa with absence of skin|COL7A1-related disorder"
+      "condition": "not provided|7 conditions|Dystrophic epidermolysis bullosa|Autosomal dominant generalized dystrophic epidermolysis bullosa|Dominant dystrophic epidermolysis bullosa with absence of skin|COL7A1-related disorder"
     },
     "2031": {
       "pos": 2031,
@@ -6667,7 +6667,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "Recessive dystrophic epidermolysis bullosa|not provided|7 conditions|Epidermolysis bullosa dystrophica|Duane retraction syndrome"
+      "condition": "Recessive dystrophic epidermolysis bullosa|not provided|7 conditions|Dystrophic epidermolysis bullosa|Duane retraction syndrome"
     },
     "2034": {
       "pos": 2034,
@@ -6680,7 +6680,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Generalized dominant dystrophic epidermolysis bullosa|not provided|Epidermolysis bullosa dystrophica|Recessive dystrophic epidermolysis bullosa;Generalized dominant dystrophic epidermolysis bullosa|COL7A1-related disorder"
+      "condition": "Autosomal dominant generalized dystrophic epidermolysis bullosa|Dystrophic epidermolysis bullosa|not provided|Autosomal dominant generalized dystrophic epidermolysis bullosa;Recessive dystrophic epidermolysis bullosa|COL7A1-related disorder"
     },
     "2043": {
       "pos": 2043,
@@ -6693,7 +6693,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Generalized dominant dystrophic epidermolysis bullosa|not provided|Pretibial dystrophic epidermolysis bullosa|Epidermolysis bullosa dystrophica|COL7A1-related disorder|Recessive dystrophic epidermolysis bullosa"
+      "condition": "Autosomal dominant generalized dystrophic epidermolysis bullosa|Pretibial epidermolysis bullosa|Dystrophic epidermolysis bullosa|not provided|Recessive dystrophic epidermolysis bullosa|COL7A1-related disorder"
     },
     "2088": {
       "pos": 2088,
@@ -6706,7 +6706,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|7 conditions|Epidermolysis bullosa dystrophica|Recessive dystrophic epidermolysis bullosa"
+      "condition": "not provided|7 conditions|Dystrophic epidermolysis bullosa|Recessive dystrophic epidermolysis bullosa"
     },
     "2150": {
       "pos": 2150,
@@ -6732,7 +6732,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Recessive dystrophic epidermolysis bullosa|not provided|Pretibial dystrophic epidermolysis bullosa|COL7A1-related disorder"
+      "condition": "Recessive dystrophic epidermolysis bullosa|not provided|Pretibial epidermolysis bullosa|COL7A1-related disorder"
     },
     "2287": {
       "pos": 2287,
@@ -6745,7 +6745,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Recessive dystrophic epidermolysis bullosa|Nonsyndromic congenital nail disorder 8|Generalized dominant dystrophic epidermolysis bullosa|not provided|Epidermolysis bullosa dystrophica|COL7A1-related disorder"
+      "condition": "not provided|Autosomal dominant generalized dystrophic epidermolysis bullosa|Recessive dystrophic epidermolysis bullosa|Nonsyndromic congenital nail disorder 8|Dystrophic epidermolysis bullosa|COL7A1-related disorder"
     },
     "2304": {
       "pos": 2304,
@@ -6771,7 +6771,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Epidermolysis bullosa dystrophica|not provided|Recessive dystrophic epidermolysis bullosa"
+      "condition": "Dystrophic epidermolysis bullosa|not provided|Recessive dystrophic epidermolysis bullosa"
     },
     "2374": {
       "pos": 2374,
@@ -6784,7 +6784,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|7 conditions|Recessive dystrophic epidermolysis bullosa|Epidermolysis bullosa dystrophica|Generalized dominant dystrophic epidermolysis bullosa"
+      "condition": "not provided|7 conditions|Recessive dystrophic epidermolysis bullosa|Dystrophic epidermolysis bullosa|Autosomal dominant generalized dystrophic epidermolysis bullosa"
     },
     "2398": {
       "pos": 2398,
@@ -6836,7 +6836,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Recessive dystrophic epidermolysis bullosa|not provided|Epidermolysis bullosa dystrophica|7 conditions"
+      "condition": "Recessive dystrophic epidermolysis bullosa|not provided|Dystrophic epidermolysis bullosa|7 conditions"
     },
     "2680": {
       "pos": 2680,
@@ -6849,7 +6849,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Recessive dystrophic epidermolysis bullosa|Epidermolysis bullosa dystrophica"
+      "condition": "not provided|Recessive dystrophic epidermolysis bullosa|Dystrophic epidermolysis bullosa"
     },
     "2689": {
       "pos": 2689,
@@ -6862,7 +6862,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|COL7A1-related disorder|Epidermolysis bullosa dystrophica|Recessive dystrophic epidermolysis bullosa"
+      "condition": "not provided|COL7A1-related disorder|Recessive dystrophic epidermolysis bullosa|Dystrophic epidermolysis bullosa"
     },
     "2749": {
       "pos": 2749,
@@ -6875,7 +6875,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic/Likely pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "Recessive dystrophic epidermolysis bullosa|not provided|Epidermolysis bullosa dystrophica|COL7A1-related disorder"
+      "condition": "Recessive dystrophic epidermolysis bullosa|not provided|Dystrophic epidermolysis bullosa|COL7A1-related disorder"
     },
     "2775": {
       "pos": 2775,
@@ -6888,7 +6888,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Pathogenic",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Recessive dystrophic epidermolysis bullosa|Epidermolysis bullosa dystrophica"
+      "condition": "not provided|Recessive dystrophic epidermolysis bullosa|Dystrophic epidermolysis bullosa"
     }
   },
   "COL8A1": {},
@@ -7010,7 +7010,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Stickler syndrome, type 4"
+      "condition": "not provided|Stickler syndrome type 4"
     },
     "875": {
       "pos": 875,
@@ -7023,7 +7023,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Stickler syndrome, type 4;Epiphyseal dysplasia, multiple, 6|Inborn genetic diseases|not specified|COL9A1-related disorder"
+      "condition": "not provided|Epiphyseal dysplasia, multiple, 6;Stickler syndrome type 4|COL9A1-related disorder|not specified|Inborn genetic diseases"
     },
     "899": {
       "pos": 899,
@@ -7100,10 +7100,10 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "aaChange": "p.Gly105Arg",
       "variationId": "1979938",
       "significance": "VUS",
-      "rawSignificance": "Uncertain significance",
+      "rawSignificance": "Uncertain significance/VUS-mid",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Meniere disease|Inborn genetic diseases"
+      "condition": "not provided|Meniere disease|Inborn genetic diseases|Epiphyseal dysplasia, multiple, 2"
     },
     "181": {
       "pos": 181,
@@ -7352,7 +7352,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Conflicting classifications of pathogenicity",
       "reviewStatus": "criteria provided, conflicting classifications",
       "multipleSubmitters": false,
-      "condition": "not provided|Epiphyseal dysplasia, multiple, 3;Intervertebral disc disorder|Retinal detachment;Lattice retinal degeneration|Connective tissue disorder|COL9A3-related disorder|Epiphyseal dysplasia, multiple, 3|not specified"
+      "condition": "not provided|Epiphyseal dysplasia, multiple, 3;Intervertebral disc disorder|Retinal detachment;Retinal lattice degeneration|Disorder of connective tissue|COL9A3-related disorder|Epiphyseal dysplasia, multiple, 3|not specified"
     },
     "136": {
       "pos": 136,
@@ -7651,7 +7651,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Epiphyseal dysplasia, multiple, 3;Intervertebral disc disorder|Inborn genetic diseases"
+      "condition": "not provided|Intervertebral disc disorder;Epiphyseal dysplasia, multiple, 3|Inborn genetic diseases"
     },
     "487": {
       "pos": 487,
@@ -7703,7 +7703,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Epiphyseal dysplasia, multiple, 3;Autosomal recessive Stickler syndrome"
+      "condition": "not provided|Epiphyseal dysplasia, multiple, 3;Stickler syndrome type 4"
     },
     "557": {
       "pos": 557,
@@ -7742,7 +7742,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided"
+      "condition": "not provided|Genetic Skeletal Disorder"
     },
     "613": {
       "pos": 613,
@@ -7794,7 +7794,7 @@ export const GENE_CLINVAR_MAP: Record<string, Record<number, ClinVarRecord>> = {
       "rawSignificance": "Uncertain significance",
       "reviewStatus": "criteria provided, multiple submitters, no conflicts",
       "multipleSubmitters": true,
-      "condition": "not provided|Epiphyseal dysplasia, multiple, 3;Intervertebral disc disorder|Inborn genetic diseases"
+      "condition": "not provided|Intervertebral disc disorder;Epiphyseal dysplasia, multiple, 3|Inborn genetic diseases"
     },
     "639": {
       "pos": 639,
